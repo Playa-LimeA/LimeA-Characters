@@ -17,6 +17,13 @@
     "org.limea.characters.zenless-zone-zero.ye-shunguang": 46,
     "org.limea.characters.zenless-zone-zero.vivian": 48,
     "org.limea.characters.wuthering-waves.sigrika": 51,
-    "org.limea.characters.wuthering-waves.aemeath": 53
+    "org.limea.characters.wuthering-waves.aemeath": 53,
+    "org.limea.characters.deepseek.chatgpt": 57,
+    "org.limea.characters.deepseek.claude": 58,
+    "org.limea.characters.deepseek.gemini": 59,
+    "org.limea.characters.deepseek.glm": 60,
+    "org.limea.characters.deepseek.grok": 61,
+    "org.limea.characters.deepseek.kimi": 62,
+    "org.limea.characters.deepseek.qwen": 63
   }
 }
