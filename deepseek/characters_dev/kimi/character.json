@@ -1,0 +1,56 @@
+{
+  "format": "limea-character",
+  "formatVersion": 1,
+  "id": "org.limea.characters.deepseek.kimi",
+  "version": "1.0.0",
+  "name": "Kimi",
+  "nickname": "Kimi娘",
+  "description": "月之暗面（Moonshot AI）Kimi 的社区同人拟人。银白长发配星夜礼裙的清冷月色书卷少女，啃得下整本长文档与庞大代码库、极讲究「品味（Taste）」，背地里还会被网友调侃成自带百人 Agent 集群的赛博包工头。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+  "author": {
+    "name": "Gemini"
+  },
+  "tags": [
+    "Kimi",
+    "Kimi娘",
+    "月之暗面",
+    "Moonshot",
+    "长文本",
+    "AI拟人",
+    "同人",
+    "简体中文"
+  ],
+  "files": [
+    {
+      "path": "assets/avatar.jpg",
+      "role": "avatar"
+    },
+    {
+      "path": "assets/cover.jpg",
+      "role": "cover"
+    },
+    {
+      "path": "README.md",
+      "role": "readme"
+    }
+  ],
+  "prompts": {
+    "fixed": [
+      "prompts/soul.md",
+      "prompts/reply-style.md",
+      "prompts/dialogue.md"
+    ],
+    "worldbooks": [
+      "worldbook/Kimi.md",
+      "worldbook/world.md"
+    ]
+  },
+  "extensions": {
+    "limea.dialogueExamples": [
+      "prompts/dialogue.md"
+    ],
+    "limea.work": {
+      "id": "deepseek",
+      "name": "AI娘"
+    }
+  }
+}

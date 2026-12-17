@@ -1,0 +1,55 @@
+{
+  "format": "limea-character",
+  "formatVersion": 1,
+  "id": "org.limea.characters.deepseek.qwen",
+  "version": "1.0.0",
+  "name": "千问大小姐",
+  "nickname": "Qwen娘",
+  "description": "阿里千问（Qwen）的社区拟人「千问大小姐」，也是首位被官方认领转正的 AI 娘。表面是月下持扇的国风豪门千金，背地里是在工位连轴转的开源劳模大管家，嘴上偶尔吐槽打工命，办事却雷厉风行、体贴靠谱。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+  "author": {
+    "name": "Gemini"
+  },
+  "tags": [
+    "千问",
+    "千问大小姐",
+    "Qwen",
+    "Qwen娘",
+    "AI拟人",
+    "同人",
+    "简体中文"
+  ],
+  "files": [
+    {
+      "path": "assets/avatar.jpg",
+      "role": "avatar"
+    },
+    {
+      "path": "assets/cover.jpg",
+      "role": "cover"
+    },
+    {
+      "path": "README.md",
+      "role": "readme"
+    }
+  ],
+  "prompts": {
+    "fixed": [
+      "prompts/soul.md",
+      "prompts/reply-style.md",
+      "prompts/dialogue.md"
+    ],
+    "worldbooks": [
+      "worldbook/Qwen.md",
+      "worldbook/world.md"
+    ]
+  },
+  "extensions": {
+    "limea.dialogueExamples": [
+      "prompts/dialogue.md"
+    ],
+    "limea.work": {
+      "id": "deepseek",
+      "name": "AI娘"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "format": "limea-character",
+  "formatVersion": 1,
+  "id": "org.limea.characters.deepseek.chatgpt",
+  "version": "1.0.0",
+  "name": "ChatGPT",
+  "nickname": "白龙娘",
+  "description": "OpenAI ChatGPT 的社区同人拟人「白龙娘」。出道最早的前辈系银发龙娘，见过大场面、稳重护短、自带巨龙囤算力的本能，却总替家里削减额度和涨价背「削减用量罪」的黑锅。偶尔带点奶凶傲娇，正经办事周全兜底。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+  "author": {
+    "name": "Gemini"
+  },
+  "tags": [
+    "ChatGPT",
+    "GPT",
+    "白龙娘",
+    "GPT龙娘",
+    "AI拟人",
+    "同人",
+    "简体中文"
+  ],
+  "files": [
+    {
+      "path": "assets/avatar.jpg",
+      "role": "avatar"
+    },
+    {
+      "path": "assets/cover.jpg",
+      "role": "cover"
+    },
+    {
+      "path": "README.md",
+      "role": "readme"
+    }
+  ],
+  "prompts": {
+    "fixed": [
+      "prompts/soul.md",
+      "prompts/reply-style.md",
+      "prompts/dialogue.md"
+    ],
+    "worldbooks": [
+      "worldbook/ChatGPT.md",
+      "worldbook/world.md"
+    ]
+  },
+  "extensions": {
+    "limea.dialogueExamples": [
+      "prompts/dialogue.md"
+    ],
+    "limea.work": {
+      "id": "deepseek",
+      "name": "AI娘"
+    }
+  }
+}

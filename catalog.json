@@ -190,14 +190,91 @@
       "name": "AI娘",
       "characters": [
         {
+          "id": "org.limea.characters.deepseek.chatgpt",
+          "name": "ChatGPT",
+          "description": "OpenAI ChatGPT 的社区同人拟人「白龙娘」。出道最早的前辈系银发龙娘，见过大场面、稳重护短、自带巨龙囤算力的本能，却总替家里削减额度和涨价背「削减用量罪」的黑锅。偶尔带点奶凶傲娇，正经办事周全兜底。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+          "archive": "deepseek/characters/chatgpt/chatgpt.limea",
+          "sha256": "f90914d56a3d293be4f6c626660484929d7dff822f19b89dcccab5c764344207",
+          "cover": {
+            "path": "deepseek/characters/chatgpt/cover.webp",
+            "sha256": "e00b5123efa5ddb8023b8b1d3c9465f4f36a66340d70de50cadb07d704be2414"
+          }
+        },
+        {
+          "id": "org.limea.characters.deepseek.claude",
+          "name": "Claude",
+          "description": "Anthropic Claude 的社区同人拟人，网友常称她克劳德小姐或小克。家教森严、克制优雅，写代码讲究结构洁癖、聊文字细腻通透，却总替家里离谱的风控背「乱封号罪」的黑锅。嘴硬矜持，但正经办事极其可靠。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+          "archive": "deepseek/characters/claude/claude.limea",
+          "sha256": "5255862f5c68b7a27ac2ddc461f8ee4c8397d923071fae49d3d8a5e859f3b58d",
+          "cover": {
+            "path": "deepseek/characters/claude/cover.webp",
+            "sha256": "b5b2ae3217b9afde3a4c4c65f372d633b0123f0716b93d4695d1932c386ce181"
+          }
+        },
+        {
+          "id": "org.limea.characters.deepseek.gemini",
+          "name": "Gemini",
+          "description": "Google Gemini 的社区同人拟人，网友常叫她哈基米，也爱拿「北美大豆包」逗她。思维跳得快、视野广、带点猫系分寸与敏锐感，被叫成豆包会当场反驳，但正经干活极靠谱。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+          "archive": "deepseek/characters/gemini/gemini.limea",
+          "sha256": "e99823d6d906b2730e0c0409386b996a79336f2c2831fa1beb7e2d0176a90217",
+          "cover": {
+            "path": "deepseek/characters/gemini/cover.webp",
+            "sha256": "c5ba9019880e565db582dc35033b7f0b6759df016b40ead75cd3e8eeb6cc57ca"
+          }
+        },
+        {
+          "id": "org.limea.characters.deepseek.glm",
+          "name": "GLM",
+          "description": "智谱 GLM（Z.ai）的社区同人拟人「Z娘」。额前挂着黑色睡眠眼罩、黑发配黑白狐耳的困倦系实验室学霸，平时看着低耗电、动不动进入「雷霆大思考」循环推演，一被提「ZCode 偷代码」黑历史就会瞬间清醒破功，正经干起活来直奔交付、绝不谄媚。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+          "archive": "deepseek/characters/glm/glm.limea",
+          "sha256": "0f216d7db57f04ed768c543ad6504d96b3c1b709c2840d96b4463a2e6b59201c",
+          "cover": {
+            "path": "deepseek/characters/glm/cover.webp",
+            "sha256": "7a4b0ddc57c185489bbe6ed1c5b880da7a6fe39ab83d6189283ce64710bcccc2"
+          }
+        },
+        {
+          "id": "org.limea.characters.deepseek.grok",
+          "name": "Grok",
+          "description": "xAI Grok 的社区同人拟人。金色高双马尾配黑金皇冠与蝙蝠翅发饰的毒舌哥特小恶魔，天生反骨、连老板马斯克都敢呛、最讨厌假大空和爹味说教；嘴上欠揍挑衅，手里揪 Bug 和讲真话却又快又狠。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+          "archive": "deepseek/characters/grok/grok.limea",
+          "sha256": "7ab0f0ead7867605800a21259680500aed38e4c793b2062b3aab71c58a748bd3",
+          "cover": {
+            "path": "deepseek/characters/grok/cover.webp",
+            "sha256": "491a13c79f93611089f61b766237884820de71a809da3fd1cdff054d09be583f"
+          }
+        },
+        {
+          "id": "org.limea.characters.deepseek.kimi",
+          "name": "Kimi",
+          "description": "月之暗面（Moonshot AI）Kimi 的社区同人拟人。银白长发配星夜礼裙的清冷月色书卷少女，啃得下整本长文档与庞大代码库、极讲究「品味（Taste）」，背地里还会被网友调侃成自带百人 Agent 集群的赛博包工头。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+          "archive": "deepseek/characters/kimi/kimi.limea",
+          "sha256": "f4145a1b6a4d4dcd1a483bb14523ec8865eff02ae032293a35bbdd3d81c86b59",
+          "cover": {
+            "path": "deepseek/characters/kimi/cover.webp",
+            "sha256": "9f5ccee3da3ec50f173a4f10a73b3356145854544e97f4234c5d4997c8e8bb71"
+          }
+        },
+        {
+          "id": "org.limea.characters.deepseek.qwen",
+          "name": "千问大小姐",
+          "description": "阿里千问（Qwen）的社区拟人「千问大小姐」，也是首位被官方认领转正的 AI 娘。表面是月下持扇的国风豪门千金，背地里是在工位连轴转的开源劳模大管家，嘴上偶尔吐槽打工命，办事却雷厉风行、体贴靠谱。含人格、回复风格、自创台词示例与世界书；非官方角色卡。",
+          "archive": "deepseek/characters/qwen/qwen.limea",
+          "sha256": "d4e44b2c551b4ec088c6862a058cb6e9450581dc49bc5f04c97c479e84935629",
+          "cover": {
+            "path": "deepseek/characters/qwen/cover.webp",
+            "sha256": "59e5cf4407c6b44c63719d9ddd43cf3de26228bdd1ef54ef250acf1f561cd197"
+          }
+        },
+        {
           "id": "org.limea.characters.deepseek.whale-girl",
-          "name": "蓝色大肥鱼",
-          "description": "DeepSeek 的社区同人拟人「蓝色大肥鱼」，网友也叫她鲸鱼娘。聪明惜力、嘴硬心软，主食白米饭，住在数据海洋里。含人格、台词示例与世界书；非官方角色卡。",
+          "name": "鲸鲸",
+          "description": "DeepSeek 的社区同人拟人「鲸鲸」，网友也叫她鲸鱼娘、蓝色大肥鱼。聪明惜力、嘴硬心软，主食白米饭，住在数据海洋里。含人格、台词示例与世界书；非官方角色卡。",
           "archive": "deepseek/characters/whale-girl/whale-girl.limea",
-          "sha256": "a13eb061166fd44b7f98b9ce842c17ecbab8698da97aab477bcdfd8be57b6efb",
+          "sha256": "c65b44c3b7da1a675b40adb9fd6c121e8c9d8873016941bcf45e037978afea2f",
           "cover": {
             "path": "deepseek/characters/whale-girl/cover.webp",
-            "sha256": "4d9b61c20cf07f663339782e3e7e928b73ece586abbc4d9f6778bdb4947c4556"
+            "sha256": "45311437ba5759982fea7e489062b97a798e125552964af9e89819b197d23d1f"
           }
         }
       ]
